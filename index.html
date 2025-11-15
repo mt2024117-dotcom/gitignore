@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Vocabulary Presentation</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <style>
+        body { margin: 0; overflow: hidden; }
+        canvas { display: block; }
+        #ui { position: absolute; top: 10px; left: 10px; color: white; font-family: Arial; z-index: 100; }
+        button { margin: 5px; padding: 10px; }
+        #timer { font-size: 24px; }
+        #boxes { display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); }
+        .box { width: 50px; height: 50px; background: blue; margin: 5px; display: inline-block; cursor: pointer; }
+        #voting { display: none; }
+        #reveal { display: none; }
+    </style>
+</head>
+<body>
+    <div id="ui">
+        <button id="prev">Previous</button>
+        <button id="next">Next</button>
+        <div id="timer"></div>
+    </div>
+    <div id="boxes">
+        <!-- 14 boxes will be added here -->
+    </div>
+    <div id="voting">
+        <h2>Voting</h2>
+        <div id="voteOptions"></div>
+    </div>
+    <div id="reveal">
+        <h2>The Spy is...</h2>
+        <div id="spyReveal"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
